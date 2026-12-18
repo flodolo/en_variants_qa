@@ -1,6 +1,7 @@
 {
   "case": [
     "browser/chrome/browser/browser.properties:safebrowsing.notAnAttackButton.accessKey",
+    "devtools/shared/webconsole.ftl:webconsole-filter-button-css-inactive-tooltip",
     "devtools/shared/webconsole.properties:webconsole.cssFilterButton.inactive.tooltip"
   ],
   "spelling": [

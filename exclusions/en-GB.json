@@ -18,6 +18,7 @@
     "browser/browser/addonNotifications.ftl:addon-confirm-install-some-unsigned-message",
     "browser/browser/addonNotifications.ftl:addon-confirm-install-unsigned-message",
     "browser/browser/addonNotifications.ftl:addon-downloading-and-verifying",
+    "browser/browser/aiWindow.ftl:smartwindow-tasks-form-condition.placeholder",
     "browser/browser/browser.ftl:fire-button-panel-description",
     "browser/browser/browser.ftl:popup-warning-exceeded-message",
     "browser/browser/browser.ftl:popup-warning-message",
